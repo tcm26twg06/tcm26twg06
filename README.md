@@ -1,6 +1,6 @@
-# An example work assignment Title
+# Playlists de Ginásio: a música que ajuda no treino
 
-Repository to host the project developed for 'some class', a fisrt year subject at SOMESCHOOL. Developed by Group ALPHA : [@MarcoOliveira](https://github.com/marcoamarooliveira), [add others].
+Repositório do projeto desenvolvido para Tecnologias Web, do grupo 06. Elementos: @KativaniaGomes.
 
 ## Short theme description
 
